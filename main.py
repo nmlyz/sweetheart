@@ -11,6 +11,6 @@ for t in h:
   if {w.lower()for w in u if w[2:]}&a:r+=[w for w in u if g(w)and w not in r]
  else:c=t[11:]
 M='hap yay sad sorry tir nap anx breathe ang vent exc hype lon company bor game'.split()
-o=f'Oh {n}, {M[M.index(m[:3])+1]}! I remember '+', '.join(r)+'.'
+o=f'Oh {n}, {M[M.index(m[:3])+1]}! I do remember '+', '.join(r)+'.'
 if c and f(o.lower())==f(c.lower()):o+=' again'
 open('/output/'+p[7:-3]+'.out','w').write(j.dumps({'reply':o,'remember':[w for w in f(s)if g(w)][:10]}))
