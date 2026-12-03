@@ -10,7 +10,7 @@ for t in h:
   u=f(t[6:])
   if {w.lower()for w in u if w[2:]}&a:r+=[w for w in u if g(w)and w not in r]
  else:c=t[11:]
-M='hap yay sad sorry tir rest anx breathe ang vent exc thrilling lon company bor game'.split()
+M='hap yay sad sorry tir nap anx breathe ang vent exc thrilling lon company bor game'.split()
 o=f'Oh {n}, {M[M.index(m[:3])+1]}! I remember '+', '.join(r)+'.'
-if c and f(o.lower())==f(c.lower()):o+=' x'
+if c and f(o.lower())==f(c.lower()):o+=' again'
 open('/output/'+p[7:-3]+'.out','w').write(j.dumps({'reply':o,'remember':[w for w in f(s)if g(w)][:10]}))
